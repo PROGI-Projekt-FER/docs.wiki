@@ -5,3 +5,4 @@
 | 0.3 | Napravljena poglavlja 2.1 do 2.8, 4.1 do 4.5 (nije dovršeno u potpunosti),dorađeno formatiranje| Noa Deur, Mia Periš | 11.11.2024. |
 | 0.4 | Ažurirana poglavlja 2.1 do 2.8, 4.1 do 4.5 (dovršiti dijagrame),dorađeno formatiranje|Mia Periš | 12.11.2024. |
 | 0.5 | Napravljena poglavlja 5.1 do 5.7 (Frontend,Backend i Dijagram klasa potrebno dopisati)| Mia Periš, Noa Deur| 12.11.2024. |
+| 0.6 | Dodan Frontend opis, dodani sekvencijski dijagram, ažurirani dijagrami obrazaca uporabe, dodan uml dijagram klasa| Mia Periš, Noa Deur| 14.11.2024. |
