@@ -8,7 +8,7 @@ Ovdje se nalazi dokumentacija koja će vas voditi kroz proces razvoja našeg pro
 <h3> Sveučilište u Zagrebu  
 <h3> Fakultet elektrotehnike i računarstva  
 
-<h1> Naziv projekta: Ticket2Go
+<h1> Naziv projekta: TicketSwapper
 
 Tim: TG06.3  
 Ime tima: Tiketaši
