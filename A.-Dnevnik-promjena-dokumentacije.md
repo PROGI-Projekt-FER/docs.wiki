@@ -1,9 +1,10 @@
 | Rev. | Opis promjene/dodatak | Autori | Datum |
 |----------|----------|----------|----------|
-| 0.1 | Napravljena poglavlja Home,1.1,1.2 i addendum | Noa Deur | 6.11.2024. |
-| 0.2 | Napravljena poglavlja 1.3,1.4,.1.5,1.6,1.7, Prikaz aktivnosti grupe, dorađeno formatiranje| Noa Deur | 9.11.2024. |
-| 0.3 | Napravljena poglavlja 2.1 do 2.8, 4.1 do 4.5 (nije dovršeno u potpunosti),dorađeno formatiranje| Noa Deur, Mia Periš | 11.11.2024. |
-| 0.4 | Ažurirana poglavlja 2.1 do 2.8, 4.1 do 4.5 (dovršiti dijagrame),dorađeno formatiranje|Mia Periš | 12.11.2024. |
-| 0.5 | Napravljena poglavlja 5.1 do 5.7 (Frontend,Backend i Dijagram klasa potrebno dopisati)| Mia Periš, Noa Deur| 12.11.2024. |
-| 0.6 | Dodan Frontend opis, dodani sekvencijski dijagram, ažurirani dijagrami obrazaca uporabe, dodan uml dijagram klasa| Mia Periš, Noa Deur| 14.11.2024. |
-| 0.7 | Dodan Backend opis | Mia Periš, Noa Deur| 14.11.2024. |
+| 0.1 | Napravljena poglavlja Home,1.1,1.2 i addendum | Noa Deur | 6. 11. 2024. |
+| 0.2 | Napravljena poglavlja 1.3,1.4,.1.5,1.6,1.7, Prikaz aktivnosti grupe, dorađeno formatiranje| Noa Deur | 9. 11. 2024. |
+| 0.3 | Napravljena poglavlja 2.1 do 2.8, 4.1 do 4.5 (nije dovršeno u potpunosti),dorađeno formatiranje| Noa Deur, Mia Periš | 11. 11. 2024. |
+| 0.4 | Ažurirana poglavlja 2.1 do 2.8, 4.1 do 4.5 (dovršiti dijagrame),dorađeno formatiranje|Mia Periš | 12. 11. 2024. |
+| 0.5 | Napravljena poglavlja 5.1 do 5.7 (Frontend, Backend i Dijagram klasa potrebno dopisati)| Mia Periš, Noa Deur| 12. 11. 2024. |
+| 0.6 | Dodan Frontend opis, dodani sekvencijski dijagram, ažurirani dijagrami obrazaca uporabe, dodan UML dijagram klasa| Mia Periš, Noa Deur| 14. 11. 2024. |
+| 0.7 | Dodan Backend opis | Mia Periš, Noa Deur| 14. 11. 2024. |
+| 0.8 | Ažuriran prikaz aktivnosti grupe, ispravljena gramatika cjelokupne dokumentacije | Mia Periš, Noa Deur| 14. 11. 2024. |
