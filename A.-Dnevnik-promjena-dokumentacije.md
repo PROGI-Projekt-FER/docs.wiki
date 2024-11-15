@@ -9,4 +9,4 @@
 | 0.7 | Dodan Backend opis | Mia Periš, Noa Deur| 14. 11. 2024. |
 | 0.8 | Ažurirano poglavlje 9. Prikaz aktivnosti grupe, ispravljena gramatika cjelokupne dokumentacije | Mia Periš, Noa Deur| 14. 11. 2024. |
 | 0.9 | Napravljeno poglavlje 8. Popis literature | Mia Periš, Noa Deur| 15. 11. 2024. |
-| 1.0 | Dodani gantogram plana rada i Tablica aktivnosti  | Mia Periš, Noa Deur| 15. 11. 2024. |
+| 1.0 | Ažurirano poglavlje 9. Prikaz aktivnosti grupe, dodan gantogram plana rada, dodana tablica aktivnosti | Mia Periš, Noa Deur| 15. 11. 2024. |
