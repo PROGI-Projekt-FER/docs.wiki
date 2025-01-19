@@ -10,4 +10,5 @@
 | 0.8 | Ažurirano poglavlje 9. Prikaz aktivnosti grupe, ispravljena gramatika cjelokupne dokumentacije | Mia Periš, Noa Deur| 14. 11. 2024. |
 | 0.9 | Napravljeno poglavlje 8. Popis literature | Mia Periš, Noa Deur| 15. 11. 2024. |
 | 1.0 | Ažurirano poglavlje 9. Prikaz aktivnosti grupe, dodan gantogram plana rada, dodana tablica aktivnosti | Mia Periš, Noa Deur| 15. 11. 2024. |
-| 1.0 | Dodana poglavlja 5. i 6., ispravak grešaka u dokumentaciji | Noa Deur| 6. 1. 2025. |
+| 1.1 | Dodana poglavlja 5. i 6., ispravak grešaka u dokumentaciji | Noa Deur| 6. 1. 2025. |
+| 1.2 | Dodana poglavlja 7., 8. i 9., ispravak grešaka u dokumentaciji, uređeni UML dijagrami poglavlja 3. | Mia Periš, Noa Deur| 19. 1. 2025. |
