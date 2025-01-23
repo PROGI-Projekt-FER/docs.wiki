@@ -12,3 +12,6 @@
 | 1.0 | Ažurirano poglavlje 9. Prikaz aktivnosti grupe, dodan gantogram plana rada, dodana tablica aktivnosti | Mia Periš, Noa Deur| 15. 11. 2024. |
 | 1.1 | Dodana poglavlja 5. i 6., ispravak grešaka u dokumentaciji | Noa Deur| 6. 1. 2025. |
 | 1.2 | Dodana poglavlja 7., 8. i 9., ispravak grešaka u dokumentaciji, uređeni UML dijagrami poglavlja 3. | Mia Periš, Noa Deur| 19. 1. 2025. |
+| 1.3 | Nadopunjeno poglavlje 8. | Matko Papić | 21. 1. 2025. |
+| 1.4 | Nadopunjeno poglavlje 6. | Mia Periš, Matko Papić | 22. 1. 2025. |
+| 1.5 | Dodani UML dijagrami stanja i aktivnosti, ispravljeni sekvencijski dijagrami | Noa Deur | 23. 1. 2025. |
