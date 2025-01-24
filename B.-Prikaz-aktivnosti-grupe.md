@@ -117,31 +117,30 @@
 # Tablica aktivnosti
 > Tablični prikaz aktivnosti
 
-
 | Aktivnost                        | Pavle Ergović | Matko Papić | Roko Šabić | Fran Krušelj | Noa Deur | Mia Periš | Luka Stubičan |
 |:---------------------------------|:--------------|:------------|:-----------|:-------------|:---------|:----------|:--------------|
 | Upravljanje projektom            | 10            | 2           |            |              |          |           |               |
 | Opis projektnog zadatka          |               |             |            | 2            | 1        | 1         |               |
 | Funkcionalni zahtjevi            |               |             |            |              | 2        | 3         |               |
 | Opis pojedinih obrazaca          |               |             |            | 2            | 4        | 6         |               |
-| Dijagram obrazaca                |               |             |            |              | 2        | 4         |               |
-| Sekvencijski dijagrami           |               |             |            |              | 1        | 5         |               |
+| Dijagram obrazaca                |               |             |            | 3            | 4        |           |               |
+| Sekvencijski dijagrami           |               |             |            | 3            | 5        |           |               |
 | Opis ostalih zahtjeva            |               |             |            |              | 2        |           |               |
-| Arhitektura i dizajn sustava     |               | 3           | 1          |              | 3        |           |               |
+| Arhitektura i dizajn sustava     |               | 3           | 1          |              | 4        |           |               |
 | Baza podataka                    |               | 2           | 4          |              | 2        |           |               |
-| Dijagram razreda                 |               |             | 2          |              | 1        |           |               |
+| Dijagram razreda                 |               |             | 2          |              | 2        |           |               |
 | Dijagram stanja                  |               |             |            |              |          |           |               |
-| Dijagram aktivnosti              |               |             |            |              |          |           |               |
-| Dijagram komponenti              |               |             |            |              |          |           |               |
-| Korištene tehnologije i alati    |               | 4           | 4          | 3            | 1        |           |               |
-| Ispitivanje programskog rješenja | 3             | 4           | 2          | 3            |          |           |               |
-| Upute za puštanje u pogon        |               | 2           |            |              |          |           |               |
-| Dnevnik sastajanja               | 2             |             |            |              | 1        | 1         |               |
-| Zaključak i budući rad           |               |             |            |              |          |           |               |
-| Popis literature                 |               |             |            |              | 1        |           |               |
-| Spajanje s bazom podataka        |               | 1           |            |              |          |           |               |
-| Izrada prezentacije              |               |             |            |              |          |           |               |
-| Frontend                         | 15            |             |            | 12           |          |           | 1             |
-| Backend                          |               | 10          | 8          | 2            |          |           |               |
+| Dijagram aktivnosti              |               |             |            | 3            |          |           |               |
+| Dijagram komponenti              |               |             |            | 3            |          |           |               |
+| Arhitektura komponenata i razmještaja |       |             |            |              | 3        |           |               |
+| Korištene tehnologije i alati    |               | 4           | 4          | 3            | 5        |           |               |
+| Ispitivanje programskog rješenja | 3             | 4           | 4          | 3            | 2        | 20        |               |
+| Upute za puštanje u pogon        |               | 2           |            | 3            |          |           |               |
+| Dnevnik sastajanja               | 4             |             |            |              | 2        | 1         |               |
+| Zaključak i budući rad           |               |             |            | 2            |          |           |               |
+| Popis literature                 |               |             |            | 2            |          |           |               |
+| Spajanje s bazom podataka        |               | 1           | 1          |              |          |           |               |
+| Izrada prezentacije              | 1             |             |            |              |          |           |               |
+| Frontend                         | 35            |             |            | 35           |          |           | 20            |
+| Backend                          |               | 35          | 30         | 2            |          |           |               |
 | Upogonjavanje aplikacije         | 1             | 2           | 2          | 2            |          |           |               |
-
