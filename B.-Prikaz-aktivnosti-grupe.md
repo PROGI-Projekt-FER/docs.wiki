@@ -81,7 +81,7 @@
 * **Prisustvovali:** P. Ergović, M. Papić, R. Šabić, F. Krušelj, N. Deur, M. Periš , L. Stubičan  
 
 * **Teme sastanka:**  
-  > * Prva opsežna testiranja funkcionalnosti aplikacije  
+  > * Prva opsežna [testiranja funkcionalnosti aplikacije ](https://github.com/PROGI-Projekt-FER/docs/wiki/6.-Ispitivanje-programskog-rje%C5%A1enja) 
   > * Analiza bugova i prijava grešaka za ispravke  
   > * Priprema korisničke dokumentacije i uputa za korištenje  
   > * Dogovor o završnim značajkama koje treba implementirati  
@@ -104,7 +104,7 @@
 * **Prisustvovali:** P. Ergović, M. Papić, R. Šabić, F. Krušelj, N. Deur, M. Periš  , L. Stubičan  
 
 * **Teme sastanka:**  
-  > * Testiranje svih funkcionalnosti aplikacije  
+  > * [Testiranje svih funkcionalnosti aplikacije  ](https://github.com/PROGI-Projekt-FER/docs/wiki/6.-Ispitivanje-programskog-rje%C5%A1enja)
   > * Pregled koda
   > * Završna priprema dokumentacije za predaju  
   > * Dogovor oko izrade prezentacije
