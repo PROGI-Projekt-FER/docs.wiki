@@ -83,7 +83,7 @@
 * **Teme sastanka:**  
   > * Prva opsežna [testiranja funkcionalnosti aplikacije ](https://github.com/PROGI-Projekt-FER/docs/wiki/6.-Ispitivanje-programskog-rje%C5%A1enja) 
   > * Analiza bugova i prijava grešaka za ispravke  
-  > * Priprema korisničke dokumentacije i uputa za korištenje  
+  > * Priprema [korisničke dokumentacije](https://github.com/PROGI-Projekt-FER/docs/wiki) i[ uputa za korištenje  ](https://github.com/PROGI-Projekt-FER/docs/wiki/8.-Upute-za-pu%C5%A1tanje-u-pogon)
   > * Dogovor o završnim značajkama koje treba implementirati  
   > * Pregled dosad napravljenih značajki
 
