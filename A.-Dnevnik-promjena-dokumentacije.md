@@ -15,3 +15,4 @@
 | 1.3 | Nadopunjeno poglavlje 8. | Matko Papić | 21. 1. 2025. |
 | 1.4 | Nadopunjeno poglavlje 6. | Mia Periš, Matko Papić | 22. 1. 2025. |
 | 1.5 | Dodani UML dijagrami stanja i aktivnosti, ispravljeni sekvencijski dijagrami | Noa Deur | 23. 1. 2025. |
+| 1.6 | Dodani UML dijagrami komponenti i razmještaja, ispravljeno poglavlje 6.2| Mia Periš | 24. 1. 2025. |
