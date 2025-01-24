@@ -144,3 +144,10 @@
 | Frontend                         | 35            |             |            | 35           |          |           | 20            |
 | Backend                          |               | 35          | 30         | 2            |          |           |               |
 | Upogonjavanje aplikacije         | 1             | 2           | 2          | 2            |          |           |               |
+
+# Git kontribucije 
+> Frontend repozitorij
+![image](https://github.com/user-attachments/assets/ea382059-2ad5-4a61-9cb3-09fc578c71f1)
+> Backend repozitorij
+![image](https://github.com/user-attachments/assets/f7cabe8b-9b68-49b9-af71-a0f4980ff5a4)
+
