@@ -112,7 +112,13 @@
 # Plan rada
 > Gantt prikaz
 
+> Prvi ciklus
+
 ![WhatsApp Image 2024-11-15 at 21 36 44](https://github.com/user-attachments/assets/5e31179b-dba4-49b6-9d2c-17ec8aca59d3)
+
+> Drugi ciklus
+
+![image](https://github.com/user-attachments/assets/9f26e219-3437-405c-95e3-7a9a8a688648)
 
 # Tablica aktivnosti
 > Tablični prikaz aktivnosti
