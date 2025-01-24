@@ -58,10 +58,11 @@
 * **Datum:** 9. prosinca 2023
 * **Prisustvovali:** P. Ergović, M. Papić, R. Šabić, F. Krušelj, N. Deur, M. Periš  
 * **Teme sastanka:**  
-  > * Definiranje izgleda korisničkog profila i mogućnosti upravljanja objavama  
   > * Priprema za povezivanje aplikacije s vanjskim servisima  
   > * Razrada API-ja za filtriranje  (žanrovi, vrsta događaja)  
   > * Analiza scenarija zamjene ulaznica – definiranje logike lančane zamjene  
+  > * Dogovor za prvu predaju
+  >> * Dogovoreno implementirati [stranicu za prikaz pojedine ulaznice](https://github.com/PROGI-Projekt-FER/frontend/issues/10), [filter komponentu na stranici za prikaz ulaznica](https://github.com/PROGI-Projekt-FER/frontend/issues/11), [profil](https://github.com/PROGI-Projekt-FER/frontend/issues/12), admin dashboard i značajke vezane uz moje ulaznice(prikaz svih ulaznica, prikaz zahtjeva za swap, prikaz prošlih transakcija)
 
 ---
 
