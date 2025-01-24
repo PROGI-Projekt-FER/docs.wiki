@@ -54,6 +54,59 @@
 > * Realizacija značajki na frontendu i backendu
 > * Dogovoren detaljan plan za deployment aplikacije
 
+### 6. sastanak  
+* **Datum:** 9. prosinca 2023
+* **Prisustvovali:** P. Ergović, M. Papić, R. Šabić, F. Krušelj, N. Deur, M. Periš  
+* **Teme sastanka:**  
+  > * Definiranje izgleda korisničkog profila i mogućnosti upravljanja objavama  
+  > * Priprema za povezivanje aplikacije s vanjskim servisima  
+  > * Razrada API-ja za filtriranje  (žanrovi, vrsta događaja)  
+  > * Analiza scenarija zamjene ulaznica – definiranje logike lančane zamjene  
+
+---
+
+### 7. sastanak  
+* **Datum:** 16. prosinca 2023.
+* **Prisustvovali:** P. Ergović, M. Papić, R. Šabić, F. Krušelj, N. Deur, M. Periš, L. Stubičan  
+* **Teme sastanka:**  
+  > * Integracija aplikacije s vanjskim servisima:  
+  >   - **Vremenska prognoza** za prikaz vremena na dan događaja  
+  >   - **Podaci o izvođačima** za automatsko povlačenje informacija kod glazbenih koncerata 
+  > * Dogovor o završnim značajkama koje treba implementirati  
+---
+
+### 8. sastanak  
+* **Datum:** 13. siječnja 2024.
+* **Prisustvovali:** P. Ergović, M. Papić, R. Šabić, F. Krušelj, N. Deur, M. Periš , L. Stubičan  
+
+* **Teme sastanka:**  
+  > * Prva opsežna testiranja funkcionalnosti aplikacije  
+  > * Analiza bugova i prijava grešaka za ispravke  
+  > * Priprema korisničke dokumentacije i uputa za korištenje  
+  > * Dogovor o završnim značajkama koje treba implementirati  
+  > * Pregled dosad napravljenih značajki
+
+---
+
+### 9. sastanak  
+* **Datum:** 3. veljače 2024.
+* **Prisustvovali:** P. Ergović, M. Papić, R. Šabić, F. Krušelj, N. Deur, M. Periš  , L. Stubičan  
+
+* **Teme sastanka:**  
+  > * Pregled završenih stavki
+  > * Dogovor oko finalnih koraka
+
+---
+
+### 10. sastanak  
+* **Datum:** 10. veljače 2024.
+* **Prisustvovali:** P. Ergović, M. Papić, R. Šabić, F. Krušelj, N. Deur, M. Periš  , L. Stubičan  
+
+* **Teme sastanka:**  
+  > * Testiranje svih funkcionalnosti aplikacije  
+  > * Pregled koda
+  > * Završna priprema dokumentacije za predaju  
+  > * Dogovor oko izrade prezentacije
 
 # Plan rada
 > Gantt prikaz
