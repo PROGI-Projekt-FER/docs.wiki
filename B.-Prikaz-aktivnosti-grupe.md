@@ -58,7 +58,7 @@
 * **Datum:** 9. prosinca 2023
 * **Prisustvovali:** P. Ergović, M. Papić, R. Šabić, F. Krušelj, N. Deur, M. Periš  
 * **Teme sastanka:**  
-  > * Priprema za povezivanje aplikacije s vanjskim servisima  
+  > * [Priprema za povezivanje aplikacije s vanjskim servisima](https://github.com/orgs/PROGI-Projekt-FER/projects/1?pane=issue&itemId=84234906&issue=PROGI-Projekt-FER%7Cbackend%7C5)  
   > * Razrada API-ja za filtriranje  (žanrovi, vrsta događaja)  
   > * Analiza scenarija zamjene ulaznica – definiranje logike lančane zamjene  
   > * Dogovor za prvu predaju
@@ -72,7 +72,7 @@
 * **Teme sastanka:**  
   > * Integracija aplikacije s vanjskim servisima:  
   >   - **Vremenska prognoza** za prikaz vremena na dan događaja  
-  >   - **Podaci o izvođačima** za automatsko povlačenje informacija kod glazbenih koncerata 
+  >   - **[Podaci o izvođačima](https://github.com/orgs/PROGI-Projekt-FER/projects/1?pane=issue&itemId=84234906&issue=PROGI-Projekt-FER%7Cbackend%7C5)** za automatsko povlačenje informacija kod glazbenih koncerata 
   > * Dogovor o završnim značajkama koje treba implementirati  
 ---
 
